@@ -1,4 +1,5 @@
 .serena/
 .superpowers/
+docs/superpowers/
 .env
 *.log
